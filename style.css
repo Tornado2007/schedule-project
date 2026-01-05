@@ -1,0 +1,96 @@
+/* --- Page Basics --- */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #f0f4ff, #d9e2ff);
+    margin: 0;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+h1 {
+    color: #630000;
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+    text-align: center;
+}
+
+h2 {
+    color: #000000;
+    font-size: 1.5rem;
+    margin-bottom: 10px;
+}
+
+/* --- Dropdown --- */
+select {
+    padding: 10px 15px;
+    font-size: 1rem;
+    border-radius: 8px;
+    border: 1px solid #a52fc9;
+    background-color: #e4a3f5;
+    color: #29002e;
+    margin-bottom: 20px;
+    transition: all 0.3s ease;
+}
+
+select:hover {
+    background-color: #4c73e6;
+    border-color: #2c3e50;
+}
+
+/* --- Schedule Table --- */
+table {
+    border-collapse: collapse;
+    width: 100%;
+    max-width: 700px;
+    margin: 20px auto;
+    margin-top: 20px;
+    box-shadow: 0 8px 20px rgba(27, 2, 2, 0.15);
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+th, td {
+    padding: 12px 15px;
+    text-align: left;
+}
+
+th {
+    background-color: #263d02;
+    color: rgb(183, 238, 166);
+    font-size: 1rem;
+    letter-spacing: 0.5px;
+}
+
+td {
+    background-color: #199b9b;
+    transition: background 0.3s;
+    padding: 10px 10px;
+}
+
+/* --- Hover Effects --- */
+tbody tr:hover td {
+    background-color: #e2f094;
+}
+
+/* --- Zebra Striping --- */
+tbody tr:nth-child(even) td {
+    background-color: #d44b90;
+}
+
+/* --- Responsive --- */
+@media (max-width: 768px) {
+    table, th, td {
+        font-size: 0.9rem;
+    }
+    select {
+        width: 100%;
+    }
+}
+
+/* --- Optional Highlight Current Period --- */
+.current {
+    background-color: #63003a !important;
+    font-weight: bold;
+}

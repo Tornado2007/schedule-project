@@ -1,0 +1,51 @@
+[
+    {
+        "className": "English 4",
+        "teacher": "Mr. Giblin",
+        "room": "E101",
+        "period": 1,
+        "subject": "English"
+    },
+    {
+        "className": "Quantative Reasoning+",
+        "teacher": "Ms. illuzzi and Ms. krause",
+        "room": "D205",
+        "period": 2,
+        "subject": "Math"
+    },
+    {
+        "className": "Honors NJIT Advanced Website Development",
+        "teacher": "Mrs. Herbert",
+        "room": "B114",
+        "period": 3,
+        "subject": "Computer Science"
+    },
+    {
+        "className": "Physical Ed 12 / Health 12",
+        "teacher": " Mr. Migliori",
+        "room": "GYM / H102",
+        "period": 4,
+        "subject": "Gym / Health"
+    },
+    {
+        "className": " Criminology & law and Financial Literacy",
+        "teacher": "Mr.St Angelo and ",
+        "room": "E106",
+        "period": 5,
+        "subject": "History"
+    },
+    {
+        "className": "Chorus 1",
+        "teacher": "Mr. Gattsek",
+        "room": "A104",
+        "period": 6,
+        "subject": "Music"
+    },
+    {
+        "className": "Video Editing & Meda Prod 2",
+        "teacher": "Mr. Jennings",
+        "room": "B106",
+        "period": 7,
+        "subject": "Computer Science"
+    }
+]
